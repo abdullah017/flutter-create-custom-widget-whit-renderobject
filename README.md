@@ -65,3 +65,6 @@ lib/
 ├── main.dart                    # Uygulamanın giriş noktası ve demo sayfası
 └── render_circular_layout.dart  # Asıl layout ve painting mantığını içeren RenderObject
 ```
+<img width="400" height="2868" alt="Simulator Screenshot - iPhone 16 Pro Max - 2025-09-30 at 00 39 41" src="https://github.com/user-attachments/assets/cc27ad81-3c67-466b-8a95-e35ad5c5f0c4" />
+
+
